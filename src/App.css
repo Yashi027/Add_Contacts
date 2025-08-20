@@ -1,0 +1,32 @@
+h2{
+  background-color: cadetblue;
+  color: azure;
+  width:100%;
+  height: 40px;
+  text-align: center;
+}
+label{
+  font-size: large;
+}
+input{
+  height: 25px;
+  padding: 2px;
+}
+.btn{
+  background-color: cadetblue;
+  color: azure;
+  margin-top: 10px;
+}
+.heading{
+  font-size: large;
+  margin:5px;
+  margin-top: 10px;
+}
+.acont{
+  display: flex;
+  justify-content: space-between;
+  background-color: cadetblue;
+  margin-top: 1.5px;
+  font-size: 18px;
+  padding:2px;
+}
